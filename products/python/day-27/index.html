@@ -11,13 +11,19 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Day 27: with Statement and CSV — Python in 30 Days | Skill Library</title>
-<meta name="description" content="Day 27: with Statement and CSV explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
+<title>Day 27: with Statement and CSV | Python in 30 Days</title>
+<meta name="description" content="Day 27: with Statement and CSV explained with code, real output, line-by-line detail, common mistakes and interactive MCQs.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://skilllibrary.shop/products/python/day-27/">
-<meta property="og:title" content="Day 27: with Statement and CSV | Skill Library">
+<meta property="og:title" content="Day 27: with Statement and CSV | Python in 30 Days">
 <meta property="og:description" content="Day 27 teaches the with statement and CSV files. with is a context manager: __enter__ sets things up and __exit__ cleans up, even on error. For CSV, use the csv module with newline=&quot;&quot;.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
+<meta property="og:url" content="https://skilllibrary.shop/products/python/day-27/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Day 27: with Statement and CSV | Python in 30 Days">
+<meta name="twitter:description" content="Day 27: with Statement and CSV explained with code, real output, line-by-line detail, common mistakes and interactive MCQs.">
+<meta name="twitter:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you learn on Day 27 of the Python series?", "acceptedAnswer": {"@type": "Answer", "text": "Day 27 teaches the with statement and CSV files. with is a context manager: __enter__ sets things up and __exit__ cleans up, even on error. For CSV, use the csv module with newline=\"\"."}}, {"@type": "Question", "name": "What is the common mistake on Day 27?", "acceptedAnswer": {"@type": "Answer", "text": "Forgetting close() after open() can leave data unsaved or the file locked. Always use with."}}, {"@type": "Question", "name": "Where is Day 27 used in real life?", "acceptedAnswer": {"@type": "Answer", "text": "Spreadsheets, reports and exported data are CSV files in almost every business."}}]}</script>
 <style>body{background:#0a0e0c;color:#f2f2f2;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.7}
 a{color:#00ff9c}.wrap{max-width:900px;margin:0 auto;padding:24px 18px 44px}
@@ -76,6 +82,13 @@ coffee,15</pre>
 <h2>Today's 5 Reels (from the 90-Day Plan Excel)</h2><table><tr><td class='rn'>131/450</td><td class='rt'>Concept</td><td>with open kyun</td></tr><tr><td class='rn'>132/450</td><td class='rt'>Live demo</td><td>CSV read/write demo</td></tr><tr><td class='rn'>133/450</td><td class='rt'>Common mistake</td><td>File close bhoolna</td></tr><tr><td class='rn'>134/450</td><td class='rt'>Quiz</td><td>Quiz: CSV se total</td></tr><tr><td class='rn'>135/450</td><td class='rt'>Interview / real life</td><td>Interview: context manager</td></tr></table>
 
 <div class="pn"><a href='/products/python/day-26/'>← Day 26</a><a href='/products/python/day-28/'>Day 28 →</a></div>
+<h2>Frequently Asked Questions</h2>
+<h3>What do you learn on Day 27 of the Python series?</h3>
+<p>Day 27 teaches the with statement and CSV files. with is a context manager: __enter__ sets things up and __exit__ cleans up, even on error. For CSV, use the csv module with newline=&quot;&quot;.</p>
+<h3>What is the common mistake on Day 27?</h3>
+<p>Forgetting close() after open() can leave data unsaved or the file locked. Always use with.</p>
+<h3>Where is Day 27 used in real life?</h3>
+<p>Spreadsheets, reports and exported data are CSV files in almost every business.</p>
 <footer><a href="/">Home</a><a href="/products/python/">Python Section</a><a href="/products/ebook-bundle/">eBook Bundle</a><a href="/pages/blog/">Blog</a><p>© Skill Library — skilllibrary.shop</p></footer>
 </div><script>
 function checkMCQ(name){var box=document.getElementById('mcq-'+name);var sel=document.querySelector('input[name="'+name+'"]:checked');var fb=document.getElementById('fb-'+name);if(!sel){fb.textContent='Please select an option first.';fb.style.color='#fbbf24';return;}if(parseInt(sel.value,10)===parseInt(box.dataset.correct,10)){fb.textContent='Correct! '+box.dataset.expl;fb.style.color='#00ff9c';}else{fb.textContent='Wrong. Try again. '+box.dataset.expl;fb.style.color='#ff5a5a';}}

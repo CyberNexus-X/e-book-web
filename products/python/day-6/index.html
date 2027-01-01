@@ -11,13 +11,19 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Day 6: String Methods — Python in 30 Days | Skill Library</title>
+<title>Day 6: String Methods | Python in 30 Days</title>
 <meta name="description" content="Day 6: String Methods explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://skilllibrary.shop/products/python/day-6/">
-<meta property="og:title" content="Day 6: String Methods | Skill Library">
+<meta property="og:title" content="Day 6: String Methods | Python in 30 Days">
 <meta property="og:description" content="Day 6 covers string methods like strip(), upper(), title(), split() and replace(). Strings are immutable, so every method returns a new string instead of changing the original.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
+<meta property="og:url" content="https://skilllibrary.shop/products/python/day-6/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Day 6: String Methods | Python in 30 Days">
+<meta name="twitter:description" content="Day 6: String Methods explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
+<meta name="twitter:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you learn on Day 6 of the Python series?", "acceptedAnswer": {"@type": "Answer", "text": "Day 6 covers string methods like strip(), upper(), title(), split() and replace(). Strings are immutable, so every method returns a new string instead of changing the original."}}, {"@type": "Question", "name": "What is the common mistake on Day 6?", "acceptedAnswer": {"@type": "Answer", "text": "Calling s.upper() alone does not change s, because strings are immutable. You must write s = s.upper(). Trying s[0] = \"A\" raises a TypeError."}}, {"@type": "Question", "name": "Where is Day 6 used in real life?", "acceptedAnswer": {"@type": "Answer", "text": "Cleaning usernames, emails and form input uses strip(), lower() and title() in almost every app."}}]}</script>
 <style>body{background:#0a0e0c;color:#f2f2f2;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.7}
 a{color:#00ff9c}.wrap{max-width:900px;margin:0 auto;padding:24px 18px 44px}
@@ -75,6 +81,13 @@ arhan_dev</pre>
 <h2>Today's 5 Reels (from the 90-Day Plan Excel)</h2><table><tr><td class='rn'>26/450</td><td class='rt'>Concept</td><td>upper, lower, title</td></tr><tr><td class='rn'>27/450</td><td class='rt'>Live demo</td><td>strip, replace, split demo</td></tr><tr><td class='rn'>28/450</td><td class='rt'>Common mistake</td><td>Strings immutable hain</td></tr><tr><td class='rn'>29/450</td><td class='rt'>Quiz</td><td>Quiz: naam ko capitalize karo</td></tr><tr><td class='rn'>30/450</td><td class='rt'>Interview / real life</td><td>Real life: username cleaner</td></tr></table>
 
 <div class="pn"><a href='/products/python/day-5/'>← Day 5</a><a href='/products/python/day-7/'>Day 7 →</a></div>
+<h2>Frequently Asked Questions</h2>
+<h3>What do you learn on Day 6 of the Python series?</h3>
+<p>Day 6 covers string methods like strip(), upper(), title(), split() and replace(). Strings are immutable, so every method returns a new string instead of changing the original.</p>
+<h3>What is the common mistake on Day 6?</h3>
+<p>Calling s.upper() alone does not change s, because strings are immutable. You must write s = s.upper(). Trying s[0] = &quot;A&quot; raises a TypeError.</p>
+<h3>Where is Day 6 used in real life?</h3>
+<p>Cleaning usernames, emails and form input uses strip(), lower() and title() in almost every app.</p>
 <footer><a href="/">Home</a><a href="/products/python/">Python Section</a><a href="/products/ebook-bundle/">eBook Bundle</a><a href="/pages/blog/">Blog</a><p>© Skill Library — skilllibrary.shop</p></footer>
 </div><script>
 function checkMCQ(name){var box=document.getElementById('mcq-'+name);var sel=document.querySelector('input[name="'+name+'"]:checked');var fb=document.getElementById('fb-'+name);if(!sel){fb.textContent='Please select an option first.';fb.style.color='#fbbf24';return;}if(parseInt(sel.value,10)===parseInt(box.dataset.correct,10)){fb.textContent='Correct! '+box.dataset.expl;fb.style.color='#00ff9c';}else{fb.textContent='Wrong. Try again. '+box.dataset.expl;fb.style.color='#ff5a5a';}}

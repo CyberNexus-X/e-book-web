@@ -11,13 +11,19 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Day 26: File Handling — Python in 30 Days | Skill Library</title>
+<title>Day 26: File Handling | Python in 30 Days</title>
 <meta name="description" content="Day 26: File Handling explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://skilllibrary.shop/products/python/day-26/">
-<meta property="og:title" content="Day 26: File Handling | Skill Library">
+<meta property="og:title" content="Day 26: File Handling | Python in 30 Days">
 <meta property="og:description" content="Day 26 teaches file handling. open() opens a file: &#x27;w&#x27; writes and erases old content, &#x27;a&#x27; appends, &#x27;r&#x27; reads. The with statement closes the file automatically, so you never forget close().">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
+<meta property="og:url" content="https://skilllibrary.shop/products/python/day-26/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Day 26: File Handling | Python in 30 Days">
+<meta name="twitter:description" content="Day 26: File Handling explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
+<meta name="twitter:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you learn on Day 26 of the Python series?", "acceptedAnswer": {"@type": "Answer", "text": "Day 26 teaches file handling. open() opens a file: 'w' writes and erases old content, 'a' appends, 'r' reads. The with statement closes the file automatically, so you never forget close()."}}, {"@type": "Question", "name": "What is the common mistake on Day 26?", "acceptedAnswer": {"@type": "Answer", "text": "Mode 'w' deletes the file's old content immediately. To add without deleting, use 'a', or your data is gone."}}, {"@type": "Question", "name": "Where is Day 26 used in real life?", "acceptedAnswer": {"@type": "Answer", "text": "Logs, notes apps and saved settings all write to files."}}]}</script>
 <style>body{background:#0a0e0c;color:#f2f2f2;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.7}
 a{color:#00ff9c}.wrap{max-width:900px;margin:0 auto;padding:24px 18px 44px}
@@ -70,6 +76,13 @@ print(lines)</pre>
 <h2>Today's 5 Reels (from the 90-Day Plan Excel)</h2><table><tr><td class='rn'>126/450</td><td class='rt'>Concept</td><td>open, read, write</td></tr><tr><td class='rn'>127/450</td><td class='rt'>Live demo</td><td>Notes app file mein save</td></tr><tr><td class='rn'>128/450</td><td class='rt'>Common mistake</td><td>Mode w file mita deta</td></tr><tr><td class='rn'>129/450</td><td class='rt'>Quiz</td><td>Quiz: lines count karo</td></tr><tr><td class='rn'>130/450</td><td class='rt'>Interview / real life</td><td>Real life: logs likhna</td></tr></table>
 
 <div class="pn"><a href='/products/python/day-25/'>← Day 25</a><a href='/products/python/day-27/'>Day 27 →</a></div>
+<h2>Frequently Asked Questions</h2>
+<h3>What do you learn on Day 26 of the Python series?</h3>
+<p>Day 26 teaches file handling. open() opens a file: &#x27;w&#x27; writes and erases old content, &#x27;a&#x27; appends, &#x27;r&#x27; reads. The with statement closes the file automatically, so you never forget close().</p>
+<h3>What is the common mistake on Day 26?</h3>
+<p>Mode &#x27;w&#x27; deletes the file&#x27;s old content immediately. To add without deleting, use &#x27;a&#x27;, or your data is gone.</p>
+<h3>Where is Day 26 used in real life?</h3>
+<p>Logs, notes apps and saved settings all write to files.</p>
 <footer><a href="/">Home</a><a href="/products/python/">Python Section</a><a href="/products/ebook-bundle/">eBook Bundle</a><a href="/pages/blog/">Blog</a><p>© Skill Library — skilllibrary.shop</p></footer>
 </div><script>
 function checkMCQ(name){var box=document.getElementById('mcq-'+name);var sel=document.querySelector('input[name="'+name+'"]:checked');var fb=document.getElementById('fb-'+name);if(!sel){fb.textContent='Please select an option first.';fb.style.color='#fbbf24';return;}if(parseInt(sel.value,10)===parseInt(box.dataset.correct,10)){fb.textContent='Correct! '+box.dataset.expl;fb.style.color='#00ff9c';}else{fb.textContent='Wrong. Try again. '+box.dataset.expl;fb.style.color='#ff5a5a';}}

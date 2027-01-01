@@ -11,13 +11,19 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Day 29: pip and Virtual Environments — Python in 30 Days | Skill Library</title>
-<meta name="description" content="Day 29: pip and Virtual Environments explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
+<title>Day 29: pip and Virtual Environments | Python in 30 Days</title>
+<meta name="description" content="Day 29: pip and Virtual Environments explained with code, real output, line-by-line detail, common mistakes and interactive MCQs.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://skilllibrary.shop/products/python/day-29/">
-<meta property="og:title" content="Day 29: pip and Virtual Environments | Skill Library">
+<meta property="og:title" content="Day 29: pip and Virtual Environments | Python in 30 Days">
 <meta property="og:description" content="Day 29 is about pip and virtual environments, not Python code. pip installs packages, and a venv gives each project its own isolated environment so package versions never clash between projects.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
+<meta property="og:url" content="https://skilllibrary.shop/products/python/day-29/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Day 29: pip and Virtual Environments | Python in 30 Days">
+<meta name="twitter:description" content="Day 29: pip and Virtual Environments explained with code, real output, line-by-line detail, common mistakes and interactive MCQs.">
+<meta name="twitter:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you learn on Day 29 of the Python series?", "acceptedAnswer": {"@type": "Answer", "text": "Day 29 is about pip and virtual environments, not Python code. pip installs packages, and a venv gives each project its own isolated environment so package versions never clash between projects."}}, {"@type": "Question", "name": "What is the common mistake on Day 29?", "acceptedAnswer": {"@type": "Answer", "text": "Installing every package globally makes project versions clash. Create a venv for every project."}}, {"@type": "Question", "name": "Where is Day 29 used in real life?", "acceptedAnswer": {"@type": "Answer", "text": "Every professional Python project uses a venv plus requirements.txt so teammates get the same setup."}}]}</script>
 <style>body{background:#0a0e0c;color:#f2f2f2;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.7}
 a{color:#00ff9c}.wrap{max-width:900px;margin:0 auto;padding:24px 18px 44px}
@@ -68,6 +74,13 @@ deactivate</pre>
 <h2>Today's 5 Reels (from the 90-Day Plan Excel)</h2><table><tr><td class='rn'>141/450</td><td class='rt'>Concept</td><td>pip kya hai</td></tr><tr><td class='rn'>142/450</td><td class='rt'>Live demo</td><td>venv banao demo</td></tr><tr><td class='rn'>143/450</td><td class='rt'>Common mistake</td><td>Global install ki galti</td></tr><tr><td class='rn'>144/450</td><td class='rt'>Quiz</td><td>Quiz: requirements.txt</td></tr><tr><td class='rn'>145/450</td><td class='rt'>Interview / real life</td><td>Interview: venv kyun</td></tr></table>
 
 <div class="pn"><a href='/products/python/day-28/'>← Day 28</a><a href='/products/python/day-30/'>Day 30 →</a></div>
+<h2>Frequently Asked Questions</h2>
+<h3>What do you learn on Day 29 of the Python series?</h3>
+<p>Day 29 is about pip and virtual environments, not Python code. pip installs packages, and a venv gives each project its own isolated environment so package versions never clash between projects.</p>
+<h3>What is the common mistake on Day 29?</h3>
+<p>Installing every package globally makes project versions clash. Create a venv for every project.</p>
+<h3>Where is Day 29 used in real life?</h3>
+<p>Every professional Python project uses a venv plus requirements.txt so teammates get the same setup.</p>
 <footer><a href="/">Home</a><a href="/products/python/">Python Section</a><a href="/products/ebook-bundle/">eBook Bundle</a><a href="/pages/blog/">Blog</a><p>© Skill Library — skilllibrary.shop</p></footer>
 </div><script>
 function checkMCQ(name){var box=document.getElementById('mcq-'+name);var sel=document.querySelector('input[name="'+name+'"]:checked');var fb=document.getElementById('fb-'+name);if(!sel){fb.textContent='Please select an option first.';fb.style.color='#fbbf24';return;}if(parseInt(sel.value,10)===parseInt(box.dataset.correct,10)){fb.textContent='Correct! '+box.dataset.expl;fb.style.color='#00ff9c';}else{fb.textContent='Wrong. Try again. '+box.dataset.expl;fb.style.color='#ff5a5a';}}

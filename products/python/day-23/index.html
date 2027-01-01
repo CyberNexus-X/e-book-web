@@ -11,13 +11,19 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Day 23: Scope and Recursion — Python in 30 Days | Skill Library</title>
-<meta name="description" content="Day 23: Scope and Recursion explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
+<title>Day 23: Scope and Recursion | Python in 30 Days</title>
+<meta name="description" content="Day 23: Scope and Recursion explained with code, real output, line-by-line detail, common mistakes and interactive MCQs.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://skilllibrary.shop/products/python/day-23/">
-<meta property="og:title" content="Day 23: Scope and Recursion | Skill Library">
+<meta property="og:title" content="Day 23: Scope and Recursion | Python in 30 Days">
 <meta property="og:description" content="Day 23 teaches scope and recursion. Scope decides where a variable is visible: local inside a function, global outside it. Recursion is when a function calls itself, and it always needs a base case, or it raises RecursionError.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
+<meta property="og:url" content="https://skilllibrary.shop/products/python/day-23/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Day 23: Scope and Recursion | Python in 30 Days">
+<meta name="twitter:description" content="Day 23: Scope and Recursion explained with code, real output, line-by-line detail, common mistakes and interactive MCQs.">
+<meta name="twitter:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you learn on Day 23 of the Python series?", "acceptedAnswer": {"@type": "Answer", "text": "Day 23 teaches scope and recursion. Scope decides where a variable is visible: local inside a function, global outside it. Recursion is when a function calls itself, and it always needs a base case, or it raises RecursionError."}}, {"@type": "Question", "name": "What is the common mistake on Day 23?", "acceptedAnswer": {"@type": "Answer", "text": "Forgetting the base case causes RecursionError (stack overflow). Always write the stopping condition first."}}, {"@type": "Question", "name": "Where is Day 23 used in real life?", "acceptedAnswer": {"@type": "Answer", "text": "File trees, JSON data and algorithms like binary search use recursion."}}]}</script>
 <style>body{background:#0a0e0c;color:#f2f2f2;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.7}
 a{color:#00ff9c}.wrap{max-width:900px;margin:0 auto;padding:24px 18px 44px}
@@ -88,6 +94,13 @@ print(fib(10))</pre>
 <h2>Today's 5 Reels (from the 90-Day Plan Excel)</h2><table><tr><td class='rn'>111/450</td><td class='rt'>Concept</td><td>Local vs global</td></tr><tr><td class='rn'>112/450</td><td class='rt'>Live demo</td><td>Recursion se factorial</td></tr><tr><td class='rn'>113/450</td><td class='rt'>Common mistake</td><td>Base case bhoolna</td></tr><tr><td class='rn'>114/450</td><td class='rt'>Quiz</td><td>Quiz: fibonacci</td></tr><tr><td class='rn'>115/450</td><td class='rt'>Interview / real life</td><td>Interview: recursion vs loop</td></tr></table>
 
 <div class="pn"><a href='/products/python/day-22/'>← Day 22</a><a href='/products/python/day-24/'>Day 24 →</a></div>
+<h2>Frequently Asked Questions</h2>
+<h3>What do you learn on Day 23 of the Python series?</h3>
+<p>Day 23 teaches scope and recursion. Scope decides where a variable is visible: local inside a function, global outside it. Recursion is when a function calls itself, and it always needs a base case, or it raises RecursionError.</p>
+<h3>What is the common mistake on Day 23?</h3>
+<p>Forgetting the base case causes RecursionError (stack overflow). Always write the stopping condition first.</p>
+<h3>Where is Day 23 used in real life?</h3>
+<p>File trees, JSON data and algorithms like binary search use recursion.</p>
 <footer><a href="/">Home</a><a href="/products/python/">Python Section</a><a href="/products/ebook-bundle/">eBook Bundle</a><a href="/pages/blog/">Blog</a><p>© Skill Library — skilllibrary.shop</p></footer>
 </div><script>
 function checkMCQ(name){var box=document.getElementById('mcq-'+name);var sel=document.querySelector('input[name="'+name+'"]:checked');var fb=document.getElementById('fb-'+name);if(!sel){fb.textContent='Please select an option first.';fb.style.color='#fbbf24';return;}if(parseInt(sel.value,10)===parseInt(box.dataset.correct,10)){fb.textContent='Correct! '+box.dataset.expl;fb.style.color='#00ff9c';}else{fb.textContent='Wrong. Try again. '+box.dataset.expl;fb.style.color='#ff5a5a';}}

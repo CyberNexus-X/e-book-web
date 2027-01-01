@@ -11,13 +11,19 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Day 13: List Methods — Python in 30 Days | Skill Library</title>
+<title>Day 13: List Methods | Python in 30 Days</title>
 <meta name="description" content="Day 13: List Methods explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://skilllibrary.shop/products/python/day-13/">
-<meta property="og:title" content="Day 13: List Methods | Skill Library">
+<meta property="og:title" content="Day 13: List Methods | Python in 30 Days">
 <meta property="og:description" content="Day 13 covers list methods. append() adds to the end, insert() adds at a position, remove() deletes by value, pop() takes out the last item, and sort() changes the list itself and returns None.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
+<meta property="og:url" content="https://skilllibrary.shop/products/python/day-13/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Day 13: List Methods | Python in 30 Days">
+<meta name="twitter:description" content="Day 13: List Methods explained with code, real output, line-by-line detail, common mistakes and interactive MCQs. Python Learning Series by Skill Library.">
+<meta name="twitter:image" content="https://skilllibrary.shop/assets/images/main-image.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you learn on Day 13 of the Python series?", "acceptedAnswer": {"@type": "Answer", "text": "Day 13 covers list methods. append() adds to the end, insert() adds at a position, remove() deletes by value, pop() takes out the last item, and sort() changes the list itself and returns None."}}, {"@type": "Question", "name": "What is the common mistake on Day 13?", "acceptedAnswer": {"@type": "Answer", "text": "nums = nums.sort() is a classic bug: sort() returns None and changes the list itself. Just call nums.sort()."}}, {"@type": "Question", "name": "Where is Day 13 used in real life?", "acceptedAnswer": {"@type": "Answer", "text": "Removing duplicates, sorting scores and managing carts all use these list methods."}}]}</script>
 <style>body{background:#0a0e0c;color:#f2f2f2;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.7}
 a{color:#00ff9c}.wrap{max-width:900px;margin:0 auto;padding:24px 18px 44px}
@@ -75,6 +81,13 @@ print(list(dict.fromkeys([3, 1, 3, 2])))</pre>
 <h2>Today's 5 Reels (from the 90-Day Plan Excel)</h2><table><tr><td class='rn'>61/450</td><td class='rt'>Concept</td><td>append, insert, remove</td></tr><tr><td class='rn'>62/450</td><td class='rt'>Live demo</td><td>pop, sort, reverse demo</td></tr><tr><td class='rn'>63/450</td><td class='rt'>Common mistake</td><td>sort() None return karta</td></tr><tr><td class='rn'>64/450</td><td class='rt'>Quiz</td><td>Quiz: list se duplicates</td></tr><tr><td class='rn'>65/450</td><td class='rt'>Interview / real life</td><td>Interview: append vs extend</td></tr></table>
 
 <div class="pn"><a href='/products/python/day-12/'>← Day 12</a><a href='/products/python/day-14/'>Day 14 →</a></div>
+<h2>Frequently Asked Questions</h2>
+<h3>What do you learn on Day 13 of the Python series?</h3>
+<p>Day 13 covers list methods. append() adds to the end, insert() adds at a position, remove() deletes by value, pop() takes out the last item, and sort() changes the list itself and returns None.</p>
+<h3>What is the common mistake on Day 13?</h3>
+<p>nums = nums.sort() is a classic bug: sort() returns None and changes the list itself. Just call nums.sort().</p>
+<h3>Where is Day 13 used in real life?</h3>
+<p>Removing duplicates, sorting scores and managing carts all use these list methods.</p>
 <footer><a href="/">Home</a><a href="/products/python/">Python Section</a><a href="/products/ebook-bundle/">eBook Bundle</a><a href="/pages/blog/">Blog</a><p>© Skill Library — skilllibrary.shop</p></footer>
 </div><script>
 function checkMCQ(name){var box=document.getElementById('mcq-'+name);var sel=document.querySelector('input[name="'+name+'"]:checked');var fb=document.getElementById('fb-'+name);if(!sel){fb.textContent='Please select an option first.';fb.style.color='#fbbf24';return;}if(parseInt(sel.value,10)===parseInt(box.dataset.correct,10)){fb.textContent='Correct! '+box.dataset.expl;fb.style.color='#00ff9c';}else{fb.textContent='Wrong. Try again. '+box.dataset.expl;fb.style.color='#ff5a5a';}}
