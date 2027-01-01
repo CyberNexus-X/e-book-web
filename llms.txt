@@ -1,0 +1,23 @@
+# Skill Library
+
+> Skill Library (skilllibrary.shop) is a Hindi-English digital learning library from India: a 12,000+ eBook bundle (business, finance, psychology, AI, marketing, self-growth) with lifetime access for ₹199, a free 30-day Python course, and free Hindi learning guides on Jyotish (Vedic astrology), books, personal finance and reading. Content is written for Indian readers in Hindi/Hinglish and English.
+
+## Key pages
+- [Homepage](https://skilllibrary.shop/): 12,000+ eBook bundle, ₹199 one-time, Google Drive delivery
+- [eBook Bundle](https://skilllibrary.shop/products/ebook-bundle/): the main 12,000+ Hindi-English book library
+- [Jyotish eBooks](https://skilllibrary.shop/products/astrology/): Vedic astrology books in Hindi
+- [Free Python Course](https://skilllibrary.shop/products/python/): 30-day beginner Python course with MCQs
+- [Blog](https://skilllibrary.shop/pages/blog/): free Hindi guides (58+ articles)
+
+## Popular Hindi guides
+- [12 Rashiyan – Zodiac Signs in Hindi](https://skilllibrary.shop/pages/blog/zodiac-signs-guide-hindi-12-rashiyan.html)
+- [Best Self Help Books in Hindi](https://skilllibrary.shop/pages/blog/15-best-self-help-books-hindi.html)
+- [Best Personal Finance Books in India](https://skilllibrary.shop/pages/blog/personal-finance-books-india.html)
+- [Jyotish Sikhne Ke Liye Best Book](https://skilllibrary.shop/pages/blog/jyotish-sikhne-ki-best-book-hindi.html)
+- [Kundli ke 12 Bhav](https://skilllibrary.shop/pages/blog/astrology-houses-kundli-12-bhav-hindi.html)
+- [Kundli Kaise Padhe – Birth Chart Guide](https://skilllibrary.shop/pages/blog/vedic-astrology-birth-chart-kaise-padhe-hindi.html)
+
+## About
+- Founder: Arhan Khan
+- Contact: support@skilllibrary.shop
+- Sitemap: https://skilllibrary.shop/sitemap.xml
